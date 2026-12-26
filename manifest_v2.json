@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "cc.feb.starisle.focus",
+    "restype": "quick_app",
+    "name": "星屿微光",
+    "description": "把今天做的一件小事，留在岛上。\n\n这是一款为手环设计的像素养成小游戏。从一颗发光种子开始，你可以用专注、日常打卡和呼吸放松赚取星光，慢慢建起星灯、小木屋和码头。小岛会随着四季和天气变换模样：雨天有涟漪，雪夜有暖灯。\n\n游戏最特别的是「一日一景」：喝水打卡后，岸边会漂来一只纸船；白天完成一次专注，晚上再抬腕时，小木屋会为你亮着一扇窗。喜欢的景色，还能收藏进岛屿日记。\n\n不用凑步数，也不用天天签到。哪怕几天没来，小岛也不会枯萎。",
+    "preview": [
+      "media/屏幕截图 2026-12-26 555.png",
+      "media/55.png",
+      "media/5555.png"
+    ],
+    "icon": "media/微光像素岛-应用图标.png",
+    "cover": "media/微光像素岛-3比2宣传图.png",
+    "author": [
+      {
+        "name": "qw1314",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取提取码",
+      "url": "https://feb.kealnb.cc",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/微光像素岛：专注小岛-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/微光像素岛：专注小岛-方屏款.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
